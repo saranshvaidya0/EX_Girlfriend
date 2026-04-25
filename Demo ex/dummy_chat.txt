@@ -1,0 +1,5 @@
+2023-01-01 10:00:00 - John Doe: Hey, how are you?
+2023-01-01 10:01:00 - Me: I'm good, you?
+2023-01-01 10:02:00 - John Doe: Doing great! Just working on some AI stuff.
+2023-01-01 10:03:00 - Me: That sounds awesome, keep it up!
+2023-01-01 10:04:00 - John Doe: Will do. Catch you later!
