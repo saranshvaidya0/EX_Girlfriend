@@ -1,5 +1,5 @@
-# EX_Girlfriend
-# 💜 Ex-Girlfriend Talk — Setup Guide
+# EX_WhatsApp_Chat
+# 💜 EX_WhatsApp_Chat Talk — Setup Guide
 
 ## File Structure
 
